@@ -1,0 +1,30 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller (ejecutable y temporales)
+build/
+dist/
+*.spec
+
+# Configuración local de PyCharm / IDEs
+.idea/
+.vscode/
+
+# Archivos de entrada, salida y logos locales (datos sensibles / pesados)
+*.pdf
+*.xlsx
+*.png
+
+# Excepciones: mantener los logos institucionales en el repositorio
+!logo_minsa.png
+!logo_sismed.png
+
+# Archivos temporales de Excel (cuando se tiene abierto el archivo)
+~$*.xlsx
